@@ -59,10 +59,10 @@ It's for business owners who are about to put out a page, an email, a form or a 
 
 Come tell me about it at Friday Strategy Sips, my free live business consulting call. It's every Friday at 6:30 pm ET, and you can ask me what to fix or what to do next.
 
-**[Save my seat](https://xolovetee.com/friday-sips/)**
+**[Save my seat](https://xolovetee.com/friday-sips/?utm_source=github&utm_medium=readme&utm_campaign=launch-checker)**
 
 ## License
 
 Free to use, change and share with my name on it. It's not for resale, and the full terms are in the [license](LICENSE).
 
-Built by [Tee](https://xolovetee.com/about/), AI + Business Growth Consultant. You can also hire the AI employees I train in [The AI Office](https://xolovetee.com/hire-ai-employees/).
+Built by [Tee](https://xolovetee.com/about/?utm_source=github&utm_medium=readme&utm_campaign=launch-checker), AI + Business Growth Consultant. You can also hire the AI employees I train in [The AI Office](https://xolovetee.com/hire-ai-employees/?utm_source=github&utm_medium=readme&utm_campaign=launch-checker).

@@ -5,7 +5,7 @@ description: Checks a page, email, cart, form or whole launch before it goes pub
 
 # Launch Checker
 
-A Claude skill by [xolovetee](https://xolovetee.com).
+A Claude skill by [xolovetee](https://xolovetee.com/?utm_source=github&utm_medium=readme&utm_campaign=launch-checker).
 
 Nothing goes public with a broken link, a wrong price, an old date or a dead end. You check. You don't build or fix.
 
