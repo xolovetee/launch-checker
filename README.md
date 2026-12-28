@@ -33,7 +33,7 @@ If it can't open something or see it at phone size, you'll get a short list of w
 **In the Claude app:**
 
 1. Download [launch-checker.zip](https://github.com/xolovetee/launch-checker/raw/main/launch-checker.zip).
-2. Open Claude on your computer, go to **Settings > Capabilities** and turn on **Code execution and file creation**.
+2. Open Claude on your computer, go to **Settings > Capabilities** and turn on **Code execution and file creation**. In newer versions, it's called **Create and edit files**.
 3. Go to **Plugins > Add > Upload plugin** and pick the zip. If you don't see Plugins, go to **Customize > Skills > + > Create skill > Upload a skill**.
 4. Start a new chat and say "Check my launch."
 
